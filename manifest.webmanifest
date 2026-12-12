@@ -1,0 +1,17 @@
+{
+  "name": "SKF AI Marketing Agent",
+  "short_name": "SKF Agent",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f5",
+  "theme_color": "#8f1428",
+  "description": "Shree Khatushyam Fashion Shop Rajpur marketing agent",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
